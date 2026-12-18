@@ -1,0 +1,8 @@
+**Study AI-Powered Personalized Learning and Assessment Platform**
+
+1. The platform provides personalized learning experiences using Artificial Intelligence (AI) based on each student's learning needs.
+2. It allows students to upload study materials in PDF, DOCX, and TXT formats.
+3. AI automatically generates summaries, revision notes, flashcards, and quizzes from uploaded materials.
+4. It evaluates student performance, calculates scores, and identifies weak topics.
+5. The system creates personalized seven-day study schedules to improve learning and examination preparation.
+6. It uses React, Python Flask, Groq AI, and Firebase Firestore to provide an intelligent and interactive learning environment.
